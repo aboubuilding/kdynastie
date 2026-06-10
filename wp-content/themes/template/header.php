@@ -557,6 +557,7 @@
                         <ul class="submenu">
                             <li><a href="<?php echo esc_url(home_url('/gouvernance')); ?>">Gouvernance</a></li>
                             <li><a href="<?php echo esc_url(home_url('/presentation')); ?>">Présentation</a></li>
+                             <li><a href="<?php echo esc_url(home_url('/nos-expertises')); ?>">Nos expertises</a></li>
                         </ul>
                     </li>
                     <li class="menu-item-has-children">
@@ -571,7 +572,7 @@
                     <li><a href="<?php echo esc_url(home_url('/nos-realisations')); ?>">Nos réalisations</a></li>
                     <li><a href="<?php echo esc_url(home_url('/nos-projets-en-cours')); ?>">Projet en cours</a></li>
                     <li><a href="<?php echo esc_url(home_url('/informations-utiles-et-conseils-pratiques')); ?>">Infos utiles</a></li>
-                    <li><a href="<?php echo esc_url(home_url('/nos-expertises')); ?>">Nos expertises</a></li>
+                   
                     <li><a href="<?php echo esc_url(home_url('/parc-des-engins')); ?>">Parc des engins</a></li>
 
 
